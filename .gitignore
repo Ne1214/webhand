@@ -1,0 +1,55 @@
+# Unity
+Library/
+Temp/
+obj/
+Builds/
+*.csproj
+*.sln
+*.sln.meta
+
+# IDE
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+ENV/
+env/
+
+# Environment
+.env
+.env.local
+*.log
+
+# Project specific
+sBuild/
+output/
+complte/
